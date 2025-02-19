@@ -1,0 +1,1 @@
+The Abstract Factory Pattern is a design pattern that provides an interface for creating families of related or dependent objects without specifying their concrete classes. It’s particularly useful when the system needs to be independent of how its objects are created, composed, and represented, but also needs to work with families of objects that are related.
