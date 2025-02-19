@@ -1,0 +1,5 @@
+* Abstract Factory: This is an interface that declares methods for creating abstract products (e.g., createProductA() and createProductB()).
+* Concrete Factory: These are the classes that implement the abstract factory methods. Each concrete factory is responsible for creating a family of related products (e.g., ConcreteFactory1 could create ProductA1 and ProductB1).
+* Abstract Products: These are interfaces that declare the type of products that can be created. There are usually multiple product families, and each family has its own abstract product interface (e.g., ProductA and ProductB).
+* Concrete Products: These are the actual implementations of the abstract product interfaces (e.g., ProductA1, ProductA2, ProductB1, ProductB2).
+* Client: The client uses only the abstract factory and product interfaces to interact with the system. It doesn’t need to know which concrete class it’s dealing with, making the system more flexible.
