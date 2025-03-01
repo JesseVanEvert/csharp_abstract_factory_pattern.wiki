@@ -1,0 +1,1 @@
+1. _It isolates concrete classes_. The client interacts with the 
